@@ -95,7 +95,7 @@ def send_telegram(trips):
         print("Telegram notification sent!")
     else:
         print(f"Telegram error: {resp.text}")
-
+# updated
 if __name__ == "__main__":
     print("Checking: Dhaka → Lalmonirhat | 25-May-2026")
     print("Target: S.R Travels (Pvt) Ltd | AC (bus_type=1)")
